@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "upgrader",
+  "version": "${version}",
+  "name": "Upgrader",
+  "description": "Предмет-апгрейдер: кожен предмет має свою ціну прокачки, ти обираєш у що його прокачати.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.upgrader.UpgraderMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
